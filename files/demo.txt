@@ -1,0 +1,6 @@
+Hello from 8pc!
+This is a demo file served as an open directory via jsDelivr.
+Directory: https://cdn.jsdelivr.net/gh/zzzack/shareweb@main/files/
+
+
+
