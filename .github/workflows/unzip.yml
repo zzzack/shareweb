@@ -8,12 +8,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o shareweb-part1.zip
-          unzip -o shareweb-part2.zip
-          unzip -o shareweb-part3.zip
-          rm -f shareweb-part1.zip shareweb-part2.zip shareweb-part3.zip
+          unzip -o shareweb-music1.zip
+          unzip -o shareweb-music2.zip
+          unzip -o shareweb-music3.zip
+          rm -f shareweb-music1.zip shareweb-music2.zip shareweb-music3.zip
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Add public-domain nostalgia content by language"
+          git commit -m "Add more public-domain music by language"
           git push
