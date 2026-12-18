@@ -1,7 +1,6 @@
 {
  "name": "shareweb",
  "base": "https://cdn.jsdelivr.net/gh/zzzack/shareweb@main/",
- "note": "Directory listing via jsDelivr is unavailable above 50MB repo size; use this index. Individual files are served by jsDelivr with CORS *.",
  "files": [
   {
    "path": "files/zh/books/hongloumeng.epub",
@@ -14,12 +13,12 @@
    "source": "https://www.gutenberg.org/cache/epub/24264/pg24264.epub"
   },
   {
-   "path": "files/zh/audio/na-han-kong-yiji.mp3",
+   "path": "files/zh/audio/na-han-kong-yiji.opus",
    "lang": "zh",
    "category": "audio",
-   "name": "na-han-kong-yiji.mp3",
+   "name": "na-han-kong-yiji.opus",
    "title": "《呐喊·孔乙己》鲁迅朗读 (LibriVox)",
-   "size": 5293239,
+   "size": 2591026,
    "license": "LibriVox, public domain",
    "source": "https://archive.org/download/call_to_arms_jl_librivox/calltoarms_03_lu_64kb.mp3"
   },
@@ -29,7 +28,7 @@
    "category": "music",
    "name": "molihua-fm.opus",
    "title": "《茉莉花》FM 合成版",
-   "size": 507905,
+   "size": 232337,
    "license": "Wikimedia Commons, CC0",
    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%E8%8C%89%E8%8E%89%E8%8A%B1-FM%E6%BC%94%E7%A4%BA.opus"
   },
@@ -44,6 +43,36 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Shanghai._The_Bund%2C_circa_1935.jpg"
   },
   {
+   "path": "files/zh/music/gong-xi-gong-xi-1946.opus",
+   "lang": "zh",
+   "category": "music",
+   "name": "gong-xi-gong-xi-1946.opus",
+   "title": "《恭喜恭喜》姚莉演唱，1946 年录音",
+   "size": 1362294,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Gong_Xi_Gong_Xi_%28%E6%81%AD%E5%96%9C%E6%81%AD%E5%96%9C%29%2C_written_and_composed_by_Chen_Gexin_%28%E9%99%B3%E6%AD%8C%E8%BE%9B%29%2C_sung_by_Yao_Lee_%28%E5%A7%9A%E8%8E%89%29%2C_1940s_recording.opus"
+  },
+  {
+   "path": "files/zh/music/yu-wang-tan-ming-c1920.opus",
+   "lang": "zh",
+   "category": "music",
+   "name": "yu-wang-tan-ming-c1920.opus",
+   "title": "《渔王叹明》，约 1920 年录音",
+   "size": 1014541,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Yu_Wang_Tan_Ming_%28c._1920%29.ogg"
+  },
+  {
+   "path": "files/zh/music/cup-of-solid-gold-1914.opus",
+   "lang": "zh",
+   "category": "music",
+   "name": "cup-of-solid-gold-1914.opus",
+   "title": "《巩金瓯》清朝国歌录音（1914）",
+   "size": 420965,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cup_of_Solid_Gold_1914.ogg"
+  },
+  {
    "path": "files/ja/books/rashomon.txt",
    "lang": "ja",
    "category": "books",
@@ -54,22 +83,22 @@
    "source": "https://www.gutenberg.org/files/1982/1982-0.txt"
   },
   {
-   "path": "files/ja/audio/toshishun-01.mp3",
+   "path": "files/ja/audio/toshishun-01.opus",
    "lang": "ja",
    "category": "audio",
-   "name": "toshishun-01.mp3",
+   "name": "toshishun-01.opus",
    "title": "『杜子春』第1部朗读 (LibriVox)",
-   "size": 3080320,
+   "size": 740267,
    "license": "LibriVox, CC0",
    "source": "https://archive.org/download/toshisyun_um_librivox/toshisyun_01_akutagawa.mp3"
   },
   {
-   "path": "files/ja/music/kimi-ga-yo-1930.ogg",
+   "path": "files/ja/music/kimi-ga-yo-1930.opus",
    "lang": "ja",
    "category": "music",
-   "name": "kimi-ga-yo-1930.ogg",
+   "name": "kimi-ga-yo-1930.opus",
    "title": "『君が代』1930 年录音",
-   "size": 1470108,
+   "size": 546080,
    "license": "Wikimedia Commons, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Kimi_ga_Yo_1930.ogg"
   },
@@ -84,6 +113,36 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/1930s_Japan_Travel_Poster_Kyoto_1.jpg"
   },
   {
+   "path": "files/ja/music/hotaru-no-hikari.opus",
+   "lang": "ja",
+   "category": "music",
+   "name": "hotaru-no-hikari.opus",
+   "title": "『蛍の光』Hotaru no Hikari",
+   "size": 331144,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hotaru_no_Hikari%28Auld_lang_syne_in_Japan%29.ogg"
+  },
+  {
+   "path": "files/ja/music/kagome-kagome.opus",
+   "lang": "ja",
+   "category": "music",
+   "name": "kagome-kagome.opus",
+   "title": "『かごめかごめ』电子合成版",
+   "size": 108461,
+   "license": "Wikimedia Commons, CC0",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kagome_Kagome_-_Robotic_Notes.ogg"
+  },
+  {
+   "path": "files/ja/music/matsumae-oiwake-1931.opus",
+   "lang": "ja",
+   "category": "music",
+   "name": "matsumae-oiwake-1931.opus",
+   "title": "『松前追分』1931 年民谣录音",
+   "size": 1087470,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Matsumae--Oiwake_%281931%29.ogg"
+  },
+  {
    "path": "files/ko/books/chunhyang.txt",
    "lang": "ko",
    "category": "books",
@@ -94,22 +153,22 @@
    "source": "https://archive.org/download/chunhyang-tale/%EC%97%B4%EB%85%80_%EC%B6%98%ED%96%A5_%EC%88%98%EC%A0%88%EA%B0%80_djvu.txt"
   },
   {
-   "path": "files/ko/audio/animal-meeting-01.mp3",
+   "path": "files/ko/audio/animal-meeting-01.opus",
    "lang": "ko",
    "category": "audio",
-   "name": "animal-meeting-01.mp3",
+   "name": "animal-meeting-01.opus",
    "title": "『금수회의록』(1908) 第1章朗读 (LibriVox)",
-   "size": 4534272,
+   "size": 2100456,
    "license": "LibriVox, public domain",
    "source": "https://archive.org/download/animal_meeting_1509_librivox/animalmeeting_01_ahn_64kb.mp3"
   },
   {
-   "path": "files/ko/music/arirang.ogg",
+   "path": "files/ko/music/arirang.opus",
    "lang": "ko",
    "category": "music",
-   "name": "arirang.ogg",
+   "name": "arirang.opus",
    "title": "《아리랑》Arirang 军乐队版",
-   "size": 1994092,
+   "size": 720468,
    "license": "Wikimedia Commons, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Arirang_%28USAS%29.ogg"
   },
@@ -124,6 +183,36 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/WestGate_of_Seoul_1900s.jpg"
   },
   {
+   "path": "files/ko/music/cheongchun-gyegeup-1938.opus",
+   "lang": "ko",
+   "category": "music",
+   "name": "cheongchun-gyegeup-1938.opus",
+   "title": "《청춘계급》1938 年 swing jazz 录音",
+   "size": 1127346,
+   "license": "Wikimedia Commons, public domain (South Korea)",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kim_Hae-Song%2C_Cheong-chun-gye-geup.ogg"
+  },
+  {
+   "path": "files/ko/music/sorrow-of-korea-1931.opus",
+   "lang": "ko",
+   "category": "music",
+   "name": "sorrow-of-korea-1931.opus",
+   "title": "《조선의 애수》洪蘭坡，1931 年录音",
+   "size": 1330913,
+   "license": "Wikimedia Commons, public domain (South Korea)",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Sorrow_of_Korea.ogg"
+  },
+  {
+   "path": "files/ko/music/changbu-taryeong.opus",
+   "lang": "ko",
+   "category": "music",
+   "name": "changbu-taryeong.opus",
+   "title": "《창부타령》京畿民谣",
+   "size": 872379,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/Changbu_Taryeong.wav/Changbu_Taryeong.wav.ogg"
+  },
+  {
    "path": "files/en/books/pride-and-prejudice.epub",
    "lang": "en",
    "category": "books",
@@ -134,22 +223,22 @@
    "source": "https://www.gutenberg.org/cache/epub/1342/pg1342.epub"
   },
   {
-   "path": "files/en/audio/pride-and-prejudice-ch01.mp3",
+   "path": "files/en/audio/pride-and-prejudice-ch01.opus",
    "lang": "en",
    "category": "audio",
-   "name": "pride-and-prejudice-ch01.mp3",
+   "name": "pride-and-prejudice-ch01.opus",
    "title": "Pride and Prejudice ch.1 (LibriVox)",
-   "size": 2336768,
+   "size": 1124163,
    "license": "LibriVox, public domain dedication",
    "source": "https://archive.org/download/pride_prejudice_krs_librivox/pride_and_prejudice_01_austen_64kb.mp3"
   },
   {
-   "path": "files/en/music/maple-leaf-rag-1906.ogg",
+   "path": "files/en/music/maple-leaf-rag-1906.opus",
    "lang": "en",
    "category": "music",
-   "name": "maple-leaf-rag-1906.ogg",
+   "name": "maple-leaf-rag-1906.opus",
    "title": "Maple Leaf Rag (1899), U.S. Marine Band 1906 — Scott Joplin",
-   "size": 1840346,
+   "size": 638091,
    "license": "Wikimedia Commons, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1906_-_Scott_Joplin%27s_Maple_Leaf_Rag_%281899%29_played_by_the_United_States_Marine_Band.ogg"
   },
@@ -164,6 +253,36 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Marie_Lloyd_by_Langfier_Ltd.jpg"
   },
   {
+   "path": "files/en/music/the-entertainer.opus",
+   "lang": "en",
+   "category": "music",
+   "name": "the-entertainer.opus",
+   "title": "The Entertainer (1902) — Scott Joplin",
+   "size": 1672198,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/The_Entertainer_-_Scott_Joplin.ogg"
+  },
+  {
+   "path": "files/en/music/crazy-blues-1920.opus",
+   "lang": "en",
+   "category": "music",
+   "name": "crazy-blues-1920.opus",
+   "title": "Crazy Blues (1920) — Mamie Smith",
+   "size": 1382177,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mamie_Smith%2C_Crazy_Blues.ogg"
+  },
+  {
+   "path": "files/en/music/oh-susanna-1917.opus",
+   "lang": "en",
+   "category": "music",
+   "name": "oh-susanna-1917.opus",
+   "title": "Oh! Susanna (1917 recording) — Stephen Foster",
+   "size": 1399259,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Oh_Susanna1917.ogg"
+  },
+  {
    "path": "files/es/books/don-quijote.epub",
    "lang": "es",
    "category": "books",
@@ -174,22 +293,22 @@
    "source": "https://www.gutenberg.org/cache/epub/2000/pg2000.epub"
   },
   {
-   "path": "files/es/audio/don-quijote-vol1-ch01.mp3",
+   "path": "files/es/audio/don-quijote-vol1-ch01.opus",
    "lang": "es",
    "category": "audio",
-   "name": "don-quijote-vol1-ch01.mp3",
+   "name": "don-quijote-vol1-ch01.opus",
    "title": "Don Quijote vol.1 ch.1 (LibriVox)",
-   "size": 3363026,
+   "size": 1653492,
    "license": "LibriVox, public domain dedication",
    "source": "https://archive.org/download/don_quijote_vol1_0706_librivox/quijote_vol1_01_cervantes_64kb.mp3"
   },
   {
-   "path": "files/es/music/asturias-leyenda.ogg",
+   "path": "files/es/music/asturias-leyenda.opus",
    "lang": "es",
    "category": "music",
-   "name": "asturias-leyenda.ogg",
+   "name": "asturias-leyenda.opus",
    "title": "Asturias (Leyenda) — Isaac Albéniz",
-   "size": 6794980,
+   "size": 2798492,
    "license": "Wikimedia Commons via Musopen, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Isaac_Albeniz_-_suite_espanola_op._47_-_leyenda.ogg"
   },
@@ -204,6 +323,36 @@
    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Madrid_439.jpg/1280px-Madrid_439.jpg"
   },
   {
+   "path": "files/es/music/romance-anonimo.opus",
+   "lang": "es",
+   "category": "music",
+   "name": "romance-anonimo.opus",
+   "title": "Romance Anónimo, guitar",
+   "size": 1130749,
+   "license": "Wikimedia Commons, CC0",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Romance_An%C3%B3nimo_%28Jeux_interdits%29.ogg"
+  },
+  {
+   "path": "files/es/music/rumores-de-la-caleta.opus",
+   "lang": "es",
+   "category": "music",
+   "name": "rumores-de-la-caleta.opus",
+   "title": "Rumores de la Caleta, Op.71 — Isaac Albéniz",
+   "size": 2031016,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rumores_de_la_Caleta_Op_71_by_Isaac_Albeniz.ogg"
+  },
+  {
+   "path": "files/es/music/fandango-c1930.opus",
+   "lang": "es",
+   "category": "music",
+   "name": "fandango-c1930.opus",
+   "title": "Fandango, traditional Basque, Columbia record c.1930",
+   "size": 978973,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Fandango_%28c._1930%29.ogg"
+  },
+  {
    "path": "files/fr/books/candide.epub",
    "lang": "fr",
    "category": "books",
@@ -214,22 +363,22 @@
    "source": "https://www.gutenberg.org/cache/epub/4650/pg4650.epub"
   },
   {
-   "path": "files/fr/audio/candide-ch01.mp3",
+   "path": "files/fr/audio/candide-ch01.opus",
    "lang": "fr",
    "category": "audio",
-   "name": "candide-ch01.mp3",
+   "name": "candide-ch01.opus",
    "title": "Candide ch.1 (LibriVox)",
-   "size": 3058752,
+   "size": 1521584,
    "license": "LibriVox, public domain dedication",
    "source": "https://archive.org/download/candide_ou_loptimisme_b_librivox/candide_01_voltaire_64kb.mp3"
   },
   {
-   "path": "files/fr/music/clair-de-lune.ogg",
+   "path": "files/fr/music/clair-de-lune.opus",
    "lang": "fr",
    "category": "music",
-   "name": "clair-de-lune.ogg",
+   "name": "clair-de-lune.opus",
    "title": "Clair de lune — Claude Debussy",
-   "size": 2709154,
+   "size": 2287989,
    "license": "Wikimedia Commons, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/67/Clair_de_Lune_by_Claude_Debussy_%281905%2C_piano_solo%29.opus/Clair_de_Lune_by_Claude_Debussy_%281905%2C_piano_solo%29.opus.ogg"
   },
@@ -244,6 +393,36 @@
    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg/1280px-Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg"
   },
   {
+   "path": "files/fr/music/gymnopedie-no1.opus",
+   "lang": "fr",
+   "category": "music",
+   "name": "gymnopedie-no1.opus",
+   "title": "Gymnopédie No.1 — Erik Satie",
+   "size": 1264066,
+   "license": "Wikimedia Commons via Musopen, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg"
+  },
+  {
+   "path": "files/fr/music/gnossienne-no2.opus",
+   "lang": "fr",
+   "category": "music",
+   "name": "gnossienne-no2.opus",
+   "title": "Gnossienne No.2 — Erik Satie",
+   "size": 640462,
+   "license": "Wikimedia Commons, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Gnossienne_2_%28Satie%29.ogg"
+  },
+  {
+   "path": "files/fr/music/can-can-offenbach.opus",
+   "lang": "fr",
+   "category": "music",
+   "name": "can-can-offenbach.opus",
+   "title": "Can Can, Orpheus in the Underworld — Offenbach",
+   "size": 607137,
+   "license": "Wikimedia Commons via Musopen, public domain",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Offenbach_-_Orpheus_in_the_Underworld_-_Overture%2C_Can_Can_section.ogg"
+  },
+  {
    "path": "files/de/books/faust-1.epub",
    "lang": "de",
    "category": "books",
@@ -254,22 +433,22 @@
    "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.epub"
   },
   {
-   "path": "files/de/audio/ein-landarzt-01.mp3",
+   "path": "files/de/audio/ein-landarzt-01.opus",
    "lang": "de",
    "category": "audio",
-   "name": "ein-landarzt-01.mp3",
+   "name": "ein-landarzt-01.opus",
    "title": "Ein Landarzt, story 1 (LibriVox) — Franz Kafka",
-   "size": 1024882,
+   "size": 507080,
    "license": "LibriVox, public domain dedication",
    "source": "https://archive.org/download/landarzt_0807_librivox/landarzt_01_kafka_64kb.mp3"
   },
   {
-   "path": "files/de/music/moonlight-sonata-1.ogg",
+   "path": "files/de/music/moonlight-sonata-1.opus",
    "lang": "de",
    "category": "music",
-   "name": "moonlight-sonata-1.ogg",
+   "name": "moonlight-sonata-1.opus",
    "title": "Moonlight Sonata, 1st movement — Beethoven",
-   "size": 3133082,
+   "size": 1982967,
    "license": "Wikimedia Commons via Mutopia, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Moonlight_Sonata.ogg"
   },
@@ -284,212 +463,32 @@
    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Berlin-Mitte_Postkarte_053.jpg/1280px-Berlin-Mitte_Postkarte_053.jpg"
   },
   {
-   "path": "files/zh/music/gong-xi-gong-xi-1946.opus",
-   "lang": "zh",
-   "category": "music",
-   "name": "gong-xi-gong-xi-1946.opus",
-   "title": "《恭喜恭喜》姚莉演唱，1946 年录音",
-   "size": 3225358,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Gong_Xi_Gong_Xi_%28%E6%81%AD%E5%96%9C%E6%81%AD%E5%96%9C%29%2C_written_and_composed_by_Chen_Gexin_%28%E9%99%B3%E6%AD%8C%E8%BE%9B%29%2C_sung_by_Yao_Lee_%28%E5%A7%9A%E8%8E%89%29%2C_1940s_recording.opus"
-  },
-  {
-   "path": "files/zh/music/yu-wang-tan-ming-c1920.ogg",
-   "lang": "zh",
-   "category": "music",
-   "name": "yu-wang-tan-ming-c1920.ogg",
-   "title": "《渔王叹明》，约 1920 年录音",
-   "size": 2981793,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Yu_Wang_Tan_Ming_%28c._1920%29.ogg"
-  },
-  {
-   "path": "files/zh/music/cup-of-solid-gold-1914.ogg",
-   "lang": "zh",
-   "category": "music",
-   "name": "cup-of-solid-gold-1914.ogg",
-   "title": "《巩金瓯》清朝国歌录音（1914）",
-   "size": 673914,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cup_of_Solid_Gold_1914.ogg"
-  },
-  {
-   "path": "files/ja/music/hotaru-no-hikari.ogg",
-   "lang": "ja",
-   "category": "music",
-   "name": "hotaru-no-hikari.ogg",
-   "title": "『蛍の光』Hotaru no Hikari",
-   "size": 870825,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hotaru_no_Hikari%28Auld_lang_syne_in_Japan%29.ogg"
-  },
-  {
-   "path": "files/ja/music/kagome-kagome.ogg",
-   "lang": "ja",
-   "category": "music",
-   "name": "kagome-kagome.ogg",
-   "title": "『かごめかごめ』电子合成版",
-   "size": 113600,
-   "license": "Wikimedia Commons, CC0",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kagome_Kagome_-_Robotic_Notes.ogg"
-  },
-  {
-   "path": "files/ja/music/matsumae-oiwake-1931.ogg",
-   "lang": "ja",
-   "category": "music",
-   "name": "matsumae-oiwake-1931.ogg",
-   "title": "『松前追分』1931 年民谣录音",
-   "size": 2454009,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Matsumae--Oiwake_%281931%29.ogg"
-  },
-  {
-   "path": "files/ko/music/cheongchun-gyegeup-1938.ogg",
-   "lang": "ko",
-   "category": "music",
-   "name": "cheongchun-gyegeup-1938.ogg",
-   "title": "《청춘계급》1938 年 swing jazz 录音",
-   "size": 2503615,
-   "license": "Wikimedia Commons, public domain (South Korea)",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kim_Hae-Song%2C_Cheong-chun-gye-geup.ogg"
-  },
-  {
-   "path": "files/ko/music/sorrow-of-korea-1931.ogg",
-   "lang": "ko",
-   "category": "music",
-   "name": "sorrow-of-korea-1931.ogg",
-   "title": "《조선의 애수》洪蘭坡，1931 年录音",
-   "size": 4334220,
-   "license": "Wikimedia Commons, public domain (South Korea)",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Sorrow_of_Korea.ogg"
-  },
-  {
-   "path": "files/ko/music/changbu-taryeong.ogg",
-   "lang": "ko",
-   "category": "music",
-   "name": "changbu-taryeong.ogg",
-   "title": "《창부타령》京畿民谣",
-   "size": 1679550,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/Changbu_Taryeong.wav/Changbu_Taryeong.wav.ogg"
-  },
-  {
-   "path": "files/en/music/the-entertainer.ogg",
-   "lang": "en",
-   "category": "music",
-   "name": "the-entertainer.ogg",
-   "title": "The Entertainer (1902) — Scott Joplin",
-   "size": 4495868,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/The_Entertainer_-_Scott_Joplin.ogg"
-  },
-  {
-   "path": "files/en/music/crazy-blues-1920.ogg",
-   "lang": "en",
-   "category": "music",
-   "name": "crazy-blues-1920.ogg",
-   "title": "Crazy Blues (1920) — Mamie Smith",
-   "size": 2404458,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mamie_Smith%2C_Crazy_Blues.ogg"
-  },
-  {
-   "path": "files/en/music/oh-susanna-1917.ogg",
-   "lang": "en",
-   "category": "music",
-   "name": "oh-susanna-1917.ogg",
-   "title": "Oh! Susanna (1917 recording) — Stephen Foster",
-   "size": 752934,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Oh_Susanna1917.ogg"
-  },
-  {
-   "path": "files/es/music/romance-anonimo.ogg",
-   "lang": "es",
-   "category": "music",
-   "name": "romance-anonimo.ogg",
-   "title": "Romance Anónimo, guitar",
-   "size": 3937515,
-   "license": "Wikimedia Commons, CC0",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Romance_An%C3%B3nimo_%28Jeux_interdits%29.ogg"
-  },
-  {
-   "path": "files/es/music/rumores-de-la-caleta.ogg",
-   "lang": "es",
-   "category": "music",
-   "name": "rumores-de-la-caleta.ogg",
-   "title": "Rumores de la Caleta, Op.71 — Isaac Albéniz",
-   "size": 4283382,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rumores_de_la_Caleta_Op_71_by_Isaac_Albeniz.ogg"
-  },
-  {
-   "path": "files/es/music/fandango-c1930.ogg",
-   "lang": "es",
-   "category": "music",
-   "name": "fandango-c1930.ogg",
-   "title": "Fandango, traditional Basque, Columbia record c.1930",
-   "size": 2958967,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Fandango_%28c._1930%29.ogg"
-  },
-  {
-   "path": "files/fr/music/gymnopedie-no1.ogg",
-   "lang": "fr",
-   "category": "music",
-   "name": "gymnopedie-no1.ogg",
-   "title": "Gymnopédie No.1 — Erik Satie",
-   "size": 3696351,
-   "license": "Wikimedia Commons via Musopen, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg"
-  },
-  {
-   "path": "files/fr/music/gnossienne-no2.ogg",
-   "lang": "fr",
-   "category": "music",
-   "name": "gnossienne-no2.ogg",
-   "title": "Gnossienne No.2 — Erik Satie",
-   "size": 1673037,
-   "license": "Wikimedia Commons, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Gnossienne_2_%28Satie%29.ogg"
-  },
-  {
-   "path": "files/fr/music/can-can-offenbach.ogg",
-   "lang": "fr",
-   "category": "music",
-   "name": "can-can-offenbach.ogg",
-   "title": "Can Can, Orpheus in the Underworld — Offenbach",
-   "size": 1484326,
-   "license": "Wikimedia Commons via Musopen, public domain",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Offenbach_-_Orpheus_in_the_Underworld_-_Overture%2C_Can_Can_section.ogg"
-  },
-  {
-   "path": "files/de/music/blue-danube.ogg",
+   "path": "files/de/music/blue-danube.opus",
    "lang": "de",
    "category": "music",
-   "name": "blue-danube.ogg",
+   "name": "blue-danube.opus",
    "title": "An der schönen blauen Donau — Johann Strauss II",
-   "size": 2448274,
+   "size": 1052099,
    "license": "Wikimedia Commons via Musopen, CC0",
    "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Strauss%2C_An_der_sch%C3%B6nen_blauen_Donau.ogg"
   },
   {
-   "path": "files/de/music/air-on-g-string-1920.ogg",
+   "path": "files/de/music/air-on-g-string-1920.opus",
    "lang": "de",
    "category": "music",
-   "name": "air-on-g-string-1920.ogg",
+   "name": "air-on-g-string-1920.opus",
    "title": "Air on the G String (1920 cylinder) — J.S. Bach",
-   "size": 2758350,
+   "size": 1527877,
    "license": "Wikimedia Commons, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Air_%28Bach%29.ogg"
   },
   {
-   "path": "files/de/music/wiegenlied-1915.ogg",
+   "path": "files/de/music/wiegenlied-1915.opus",
    "lang": "de",
    "category": "music",
-   "name": "wiegenlied-1915.ogg",
+   "name": "wiegenlied-1915.opus",
    "title": "Wiegenlied (1915) — Brahms",
-   "size": 1534195,
+   "size": 757187,
    "license": "Wikimedia Commons, public domain",
    "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Brahms_-_Schumann-Heink_-_Wiegenlied_%28Berceuse%29_%281915%29.ogg"
   }
