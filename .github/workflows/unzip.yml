@@ -8,12 +8,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o shareweb-music1.zip
-          unzip -o shareweb-music2.zip
-          unzip -o shareweb-music3.zip
-          rm -f shareweb-music1.zip shareweb-music2.zip shareweb-music3.zip
+          rm -rf files README.md SOURCES.md
+          unzip -o shareweb-slim1.zip
+          unzip -o shareweb-slim2.zip
+          rm -f shareweb-slim1.zip shareweb-slim2.zip
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Add more public-domain music by language"
+          git commit -m "Slim content to under 50MB (Opus transcodes)"
           git push
